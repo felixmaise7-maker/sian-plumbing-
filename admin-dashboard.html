@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Admin Dashboard | Sian Plumbing</title>
+<link rel="stylesheet" href="css/admin-dashboard.css">
+</head>
+<body>
+
+<!-- Preloader -->
+<div id="preloader">
+  <div class="ball" id="ball1"></div>
+  <div class="ball" id="ball2"></div>
+  <div class="ball" id="ball3"></div>
+</div>
+
+<!-- Secret Login Form -->
+<div id="login-container">
+  <div class="login-form">
+    <h1 class="sparkle">Admin Login</h1>
+    <input type="text" id="username" placeholder="Username">
+    <input type="password" id="password" placeholder="Password">
+    <button id="login-btn">Login</button>
+    <p id="login-msg"></p>
+  </div>
+</div>
+
+<!-- Dashboard Content -->
+<div id="dashboard-container" class="hidden">
+  <header>
+    <div class="welcome-text">
+      <h1 class="sparkle">Welcome to Your Dashboard</h1>
+      <small>The fear of Jehovah is the beginning of wisdom</small>
+    </div>
+    <button id="logout-btn" class="btn">Logout</button>
+  </header>
+
+  <!-- Dashboard Actions -->
+  <section class="dashboard-actions">
+    <button class="btn">Upload Service</button>
+    <button class="btn">Edit Service</button>
+    <button class="btn">Delete Service</button>
+    <button class="btn">Upload Image</button>
+    <button class="btn">Edit Image</button>
+    <button class="btn">Delete Image</button>
+  </section>
+
+  <!-- Dashboard Stats -->
+  <section class="dashboard-data">
+    <div class="card sparkle" id="services-card">Services: 0</div>
+    <div class="card sparkle" id="images-card">Images: 0</div>
+    <div class="card sparkle" id="messages-card">Messages: 0</div>
+  </section>
+</div>
+
+<script src="js/admin-dashboard.js"></script>
+<script src="js/shared.js"></script>
+</body>
+</html>

@@ -1,0 +1,65 @@
+/* Global Theme */
+body {
+  margin: 0;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background-color: #0f172a; /* dark navy */
+  color: #f8fafc; /* near white */
+  line-height: 1.6;
+}
+
+a {
+  color: #38bdf8;
+  text-decoration: none;
+}
+a:hover {
+  text-decoration: underline;
+}
+
+/* Navbar */
+header {
+  background: #1e293b;
+  padding: 1rem 2rem;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+header h1 {
+  font-size: 1.5rem;
+  color: #38bdf8;
+}
+nav a {
+  margin-left: 1.5rem;
+  font-weight: 500;
+}
+nav a:hover {
+  color: #facc15;
+}
+
+/* Layout helpers */
+.container {
+  max-width: 1100px;
+  margin: auto;
+  padding: 2rem;
+}
+
+.grid {
+  display: grid;
+  gap: 1.5rem;
+}
+
+/* Footer navigation */
+.footer-nav {
+  text-align: center;
+  margin: 2rem 0;
+}
+.footer-nav a {
+  background: #334155;
+  color: #f8fafc;
+  padding: 0.6rem 1.2rem;
+  border-radius: 8px;
+  margin: 0 0.5rem;
+  display: inline-block;
+}
+.footer-nav a:hover {
+  background: #475569;
+}

@@ -1,0 +1,44 @@
+.contact-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 2rem;
+}
+
+form {
+  background: #1e293b;
+  padding: 2rem;
+  border-radius: 10px;
+  display: flex;
+  flex-direction: column;
+}
+form h2 {
+  margin-bottom: 1rem;
+  color: #38bdf8;
+}
+form input, form textarea {
+  margin-bottom: 1rem;
+  padding: 0.8rem;
+  border: none;
+  border-radius: 6px;
+}
+form button {
+  background: #38bdf8;
+  color: #0f172a;
+  border: none;
+  padding: 0.8rem;
+  border-radius: 6px;
+  cursor: pointer;
+}
+form button:hover {
+  background: #0ea5e9;
+}
+
+.contact-info {
+  background: #334155;
+  padding: 2rem;
+  border-radius: 10px;
+}
+.contact-info h2 {
+  color: #facc15;
+  margin-bottom: 1rem;
+}
